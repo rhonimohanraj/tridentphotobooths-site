@@ -71,13 +71,13 @@ Yes. Every package includes a custom template you approve before the event, so p
 Yes. Our Glam booth has been at weddings at the RBC Convention Centre and the Winnipeg Art Gallery, and we brought a booth to a corporate event at The Leaf in Assiniboine Park. For any other Winnipeg room, send the venue with your date and we'll confirm the floor space, power and load-in ahead of time, so the booth is ready before your first guests arrive.
 
 **Do we get copies of all the photos after the event?**
-Yes. Along with the prints and the copies guests send to their phones on the night, our photo booth packages include an online gallery of the photos taken at the booth. It is the easiest way to find the shots of guests you missed, share them with family after a Winnipeg wedding, or pass a company party's photos to your marketing team. 360 clips arrive as shareable links.
+Yes. Along with the prints and the copies guests send to their phones on the night, most of our photo booth packages include an online gallery of the photos taken at the booth, and your quote shows whether yours does. It is the easiest way to find the shots of guests you missed, share them with family after a Winnipeg wedding, or pass a company party's photos to your marketing team. 360 clips arrive as shareable links.
 
 **Do you bring props and a backdrop to Winnipeg venues?**
 Yes. Our packages include a backdrop and props, and your attendant sets them up before guests arrive and packs them away at the end of the night. You choose the backdrop from our collection to suit your Winnipeg venue and colours, and the print template is designed with your names and date or your company logo.
 
 **How early does the photo booth set up for a Winnipeg corporate event?**
-We usually arrive about an hour before the booth opens, so the backdrop, lighting and your branded template are tested before guests line up. For downtown hotels and convention centres, we confirm the load-in time, loading entrance and power with the venue ahead of the day. Tell us when your program starts and whether the booth should open at cocktails or after dinner, and we'll plan the timing around it.
+We arrive early to set up and test, so the backdrop, lighting and your branded template are ready before guests line up. For downtown hotels and convention centres, we confirm the load-in time, loading entrance and power with the venue ahead of the day. Tell us when your program starts and whether the booth should open at cocktails or after dinner, and we'll plan the timing around it.
 
 Celebrating in Westman? See our [photo booth rentals in Brandon](https://www.tridentphotobooths.ca/brandon).
 

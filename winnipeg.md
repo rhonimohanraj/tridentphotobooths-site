@@ -79,6 +79,9 @@ Yes. Our packages include a backdrop and props, and your attendant sets them up 
 **How early does the photo booth set up for a Winnipeg corporate event?**
 We arrive early to set up and test, so the backdrop, lighting and your branded template are ready before guests line up. For downtown hotels and convention centres, we confirm the load-in time, loading entrance and power with the venue ahead of the day. Tell us when your program starts and whether the booth should open at cocktails or after dinner, and we'll plan the timing around it.
 
+**How many hours should we book a photo booth for a Winnipeg wedding?**
+Our standard booking is 4 hours, which covers the end of dinner to midnight, when guests are up and dancing. If you want the booth open from cocktails to the last song, book it for the full event instead. Either way, your attendant has the backdrop and lighting ready before guests arrive, and most packages include an online gallery of every photo. Send your Winnipeg timeline and we'll match the hours.
+
 Celebrating in Westman? See our [photo booth rentals in Brandon](https://www.tridentphotobooths.ca/brandon).
 
 ## Book

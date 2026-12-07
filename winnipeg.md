@@ -1,4 +1,4 @@
-# Photo booth rental in Winnipeg, Manitoba
+# Photo booth rentals in Winnipeg, Manitoba
 
 Open Air, 360 and Glam booths for Winnipeg weddings, galas and company parties, each one run by an attendant.
 

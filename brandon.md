@@ -74,6 +74,9 @@ Yes. We design the print template with your logo, colours and the party's name, 
 **Can we book the photo booth and the DJ together for a Brandon event?**
 Yes. One booking can cover the DJ and a photo booth with a backdrop and an attendant, so you have one quote and one timeline for the night. A Brandon high school prom booked both from us in May 2026, and the pairing is common at socials and Christmas parties. Send your venue, date and guest count, and we'll quote them together.
 
+**Can we have a photo booth at a kids' Christmas party in Brandon?**
+Yes. Kids' parties work best with a short booking and photos that go straight to parents' phones. On the first weekend of December 2026 we ran the booth at two kids' Christmas parties in Brandon, two hours each, with a holiday overlay carrying each party's logo and every photo sent by QR code, text or email. Our DJ played both parties on the same booking.
+
 Planning an event in the capital? See our [photo booth rental in Winnipeg](https://www.tridentphotobooths.ca/winnipeg).
 
 ## Book

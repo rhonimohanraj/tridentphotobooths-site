@@ -104,7 +104,7 @@ Send an inquiry: https://www.tridentphotobooths.ca/inquiry.html
 ## Common questions
 
 **What areas do you serve?**
-We serve Winnipeg, Regina, Saskatoon, Calgary, and communities across Manitoba, Saskatchewan, and Alberta — from the big cities to the small towns in between. If you're a bit off the map, just ask and we'll let you know if we can make it work.
+We're based in Brandon and cover Westman, with recent bookings in Virden, Souris and Minnedosa. We also serve Winnipeg, Regina, Saskatoon, Calgary and communities across Manitoba, Saskatchewan and Alberta, including Portage la Prairie, Steinbach, Selkirk, Winkler, Morden, Moose Jaw, Dauphin and Swan River. If you're a bit off the map, just ask and we'll let you know if we can make it work.
 
 **What types of events do you cover?**
 We cover all types of events including weddings, corporate parties, galas, birthday parties, proms, grad nights, holiday events, and more. If you're celebrating, we want to be there.

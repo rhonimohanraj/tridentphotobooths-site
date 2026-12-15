@@ -77,6 +77,9 @@ Yes. One booking can cover the DJ and a photo booth with a backdrop and an atten
 **Can we have a photo booth at a kids' Christmas party in Brandon?**
 Yes. Kids' parties work best with a short booking and photos that go straight to parents' phones. On the first weekend of December 2026 we ran the booth at two kids' Christmas parties in Brandon, two hours each, with a holiday overlay carrying each party's logo and every photo sent by QR code, text or email. Our DJ played both parties on the same booking.
 
+**Should we book a print booth or a 360 booth for a Brandon Christmas party?**
+Pick by what guests should leave with. With printing, guests take home unlimited 4x6 prints on your template and an attendant runs the booth all night; that was the choice for a company Christmas party in the Victoria Inn's Imperial Ballroom on December 10, 2026. The 360 booth gives each guest a slow-motion clip to post or send, and two nights later it was the pick for another company party at the Victoria Inn.
+
 Planning an event in the capital? See our [photo booth rental in Winnipeg](https://www.tridentphotobooths.ca/winnipeg).
 
 ## Book

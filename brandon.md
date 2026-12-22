@@ -80,6 +80,9 @@ Yes. Kids' parties work best with a short booking and photos that go straight to
 **Should we book a print booth or a 360 booth for a Brandon Christmas party?**
 Pick by what guests should leave with. With printing, guests take home unlimited 4x6 prints on your template and an attendant runs the booth all night; that was the choice for a company Christmas party in the Victoria Inn's Imperial Ballroom on December 10, 2026. The 360 booth gives each guest a slow-motion clip to post or send, and two nights later it was the pick for another company party at the Victoria Inn.
 
+**Can we book a photo booth for a daytime family event in Brandon?**
+Yes. On December 19, 2026 we ran a digital photo booth from 11 am to 3 pm at a family day at the Keystone Centre. Without printing, each family gets its photos on their phones by text or QR code right after their turn, so the line keeps moving when kids are waiting. Add printing if you'd like everyone to take home unlimited 4x6 prints as well.
+
 Planning an event in the capital? See our [photo booth rental in Winnipeg](https://www.tridentphotobooths.ca/winnipeg).
 
 ## Book
